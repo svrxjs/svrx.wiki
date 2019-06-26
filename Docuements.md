@@ -64,7 +64,7 @@ Enable/disable `serveIndex middleware`. `directory` is enabled by default.
 
 `serveIndex middleware` displays a view of directory if your content base not contains a `index.html`.
 
-#### serve.historyApiFallback
+### historyApiFallback
 
 `boolean`, `object`
 
