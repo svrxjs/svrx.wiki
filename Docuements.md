@@ -56,13 +56,19 @@ The set of dev server options.
 Tell the server where to serve static content from. By default, we'll looking for contents at the current working path. 
 This option is necessary only when you want to serve static files. 
 
+#### serve.index
+
+`string`
+
+Name of the index file to serve automatically when visiting the root location, default to `index.html`.
+
 #### serve.directory 
 
 `boolean`
 
 Enable/disable `serveIndex middleware`. `directory` is enabled by default.
 
-`serveIndex middleware` displays a view of directory if your content base not contains a `index.html`.
+When visiting the root location, if there's no index file exists, `serveIndex middleware` displays a view of filelist in the directory instead of a 404 page.
 
 ### historyApiFallback
 
