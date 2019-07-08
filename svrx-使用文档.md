@@ -1,5 +1,3 @@
-# svrx
-
 ## 安装
 
 我们推荐使用cli工具来管理和使用`svrx`， 全局安装cli后你将可以在系统的任意地方使用`svrx`。
@@ -8,9 +6,9 @@
 npm install -g svrx-cli
 ```
 
-注意： cli的作用是安装和加载你指定的`svrx`版本（默认为['最新版']()），这与cli本身的版本无关。
+注意： cli 的作用是安装和加载你指定的`svrx`版本<!--（默认为['最新版']()）-->，这与 cli 本身的版本无关。
 
-`svrx-cli`将安装的svrx存储在`~/.svrx`， 你可以通过设置`SVRX_DIR`环境变量来改变这个存储路径。
+`svrx-cli`将安装的`svrx`包存储在`~/.svrx`， 你可以通过设置`SVRX_DIR`环境变量来改变这个存储路径。
 
 ## 使用
 
@@ -40,7 +38,7 @@ svrx
 如果需要对`svrx`进行配置，可以通过命令行传参来实现： 
 
 ```shell
-svrx --port 3000 --https --no-livereload --webpack --no-qrcode.ui
+svrx --port 3000 --https --no-livereload
 ```
 
 详细的参数列表可以在[这里](#参数列表)查看。
@@ -52,17 +50,7 @@ svrx --port 3000 --https --no-livereload --webpack --no-qrcode.ui
 module.exports = {
   port: 3000,
   https: true,
-  livereload: false,
-  plugins: [
-    'webpack',
-    {
-      qrcode: {
-        options: {
-          ui: false,
-        },
-      },
-    },
-  ],
+  livereload: false
 };
 ```
 
@@ -77,13 +65,14 @@ svrx install <version>  # 安装某个<版本>的svrx
 ```
 ## 插件使用
 
+<!--
 可以通过命令行的方式去使用，例如：
 
 ```shell
 svrx --markdown --webpack --portal --qrcode
 ```
-
-也可以通过配置`.svrxrc.js`去使用，在我们的项目根目录下新建一个名为`.svrxrc.js`的文件，内容如下：
+-->
+你可以通过配置`.svrxrc.js`中的`plugins`字段来启用或配置插件，如：
 
 ```js
 // .svrxrc.js
@@ -93,15 +82,14 @@ module.exports = {
      {
          name: 'qrcode',
          options: {
-             size: 'large',
-             arrayOp: [1, 2]
+             ui: false
          }
      }
   ]
 }
 ```
 
-然后再项目根目录执行`svrx`命令
+然后在项目根目录执行`svrx`命令， `svrx`会自动帮你安装`markdown`和`qrcode`插件，并运行它们。
 
 ## 常见使用场景
 
@@ -109,9 +97,12 @@ module.exports = {
 
 这里我们整理了一些`svrx`及常见插件的使用场景，希望这些配置能对你有帮助。
 
-- [webpack]()
-- [static page]()
-- ...
+- [在静态页面启用服务器](https://github.com/x-orpheus/svrx/blob/master/examples/serve-static-page)
+- [代理](https://github.com/x-orpheus/svrx/blob/master/examples/proxy)
+- [webpack](https://github.com/x-orpheus/svrx/blob/master/examples/webpack)
+- [在移动端开启 eruda dev tool](https://github.com/x-orpheus/svrx/tree/master/examples/eruda)
+- [portal - 内网穿透](https://github.com/x-orpheus/svrx/blob/master/examples/portal)
+- [利用 weinre 进行远程调试](https://github.com/x-orpheus/svrx/blob/master/examples/weinre)
 
 ## 参数列表
 
@@ -269,3 +260,9 @@ module.exports = {
 默认Cors是开启的。 
 
 svrx依赖[koa2-cors](https://github.com/zadzbw/koa2-cors)做跨域资源工程支持，更多使用方法和参数请阅读[koa2-cors参数文档](https://github.com/zadzbw/koa2-cors#options)。
+
+### registry
+
+`string`
+
+`npm`源地址，设置此选项后，`svrx`将从此源下载插件。 默认的`registry`值是你工作目录下的源地址值，即`npm config get registry`的结果。
