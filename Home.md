@@ -14,22 +14,26 @@ svrx(server-x)是一个渐进且易于使用的、插件化的前端开发工作
 
 ## 文档
 
+<!--
+// 英文文档还没写完
 You can read documentation [here](https://github.com/x-orpheus/svrx/wiki/Docuements).
-
+-->
 你可以在[这里](https://github.com/x-orpheus/svrx/wiki/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3)阅读使用文档。
 
 ## 官方插件
 
-+ [svrx-plugin-webpack](https://github.com/x-orpheus/svrx/tree/hello-svrx/packages/svrx-plugin-webpack)：webpack插件
-+ [svrx-plugin-markdown](https://github.com/x-orpheus/svrx-plugin-markdown)：markdown插件
-+ [svrx-plugin-portal](https://github.com/x-orpheus/svrx-plugin-portal)：内网穿透插件
-+ [svrx-plugin-qrcode](https://github.com/x-orpheus/svrx-plugin-qrcode) ：二维码插件
-+ [svrx-plugin-weinre](https://github.com/x-orpheus/svrx-plugin-weinre) ：weinre插件
-+ [svrx-plugin-eruda](https://github.com/x-orpheus/svrx-plugin-eruda) ：eruda插件
++ [svrx-plugin-webpack](https://github.com/x-orpheus/svrx/tree/hello-svrx/packages/svrx-plugin-webpack): webpack 插件
++ [svrx-plugin-markdown](https://github.com/x-orpheus/svrx-plugin-markdown): markdown 插件
++ [svrx-plugin-portal](https://github.com/x-orpheus/svrx-plugin-portal): 内网穿透插件
++ [svrx-plugin-qrcode](https://github.com/x-orpheus/svrx-plugin-qrcode): 二维码插件
++ [svrx-plugin-weinre](https://github.com/x-orpheus/svrx-plugin-weinre): weinre 插件
++ [svrx-plugin-eruda](https://github.com/x-orpheus/svrx-plugin-eruda): eruda 插件
 
-你可以在[这里](https://github.com/x-orpheus/svrx/wiki/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3#%E6%8F%92%E4%BB%B6%E4%BD%BF%E7%94%A8)了解使用方式
+你可以在[这里](https://github.com/x-orpheus/svrx/wiki/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3#%E6%8F%92%E4%BB%B6%E4%BD%BF%E7%94%A8)了解插件的使用方式
 
 <!--
+// 贡献文档还没写完
+
 ## 贡献
 
 请阅读[贡献指南]()。
