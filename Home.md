@@ -29,6 +29,7 @@ You can read documentation [here](https://github.com/x-orpheus/svrx/wiki/Docueme
 
 你可以在[这里](https://github.com/x-orpheus/svrx/wiki/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3#%E6%8F%92%E4%BB%B6%E4%BD%BF%E7%94%A8)了解使用方式
 
+<!--
 ## 贡献
 
 请阅读[贡献指南]()。
@@ -36,3 +37,4 @@ You can read documentation [here](https://github.com/x-orpheus/svrx/wiki/Docueme
 ## 开发一个插件
 
 如果你想开发自己的插件，请阅读[插件开发指南]()。
+-->
